@@ -1,0 +1,5 @@
+media/
+client_secret*.json
+.env
+__pycache__/
+*.pyc
